@@ -2,9 +2,61 @@
   <img src="./cover.png" alt="aicorpusx cover" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://pypi.org/project/aicorpusx/"><img alt="PyPI" src="https://img.shields.io/pypi/v/aicorpusx?logo=pypi&logoColor=white&label=pypi&color=3775A9"></a>
+  <a href="https://pypi.org/project/aicorpusx/"><img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white"></a>
+  <a href="https://pypi.org/project/aicorpusx/"><img alt="Downloads" src="https://img.shields.io/pypi/dm/aicorpusx?logo=pypi&logoColor=white&label=downloads&color=blue"></a>
+  <a href="https://github.com/Geisteswille/aicorpusx-python/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Geisteswille/aicorpusx-python?logo=github&label=stars&color=yellow"></a>
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+</p>
+
+<p align="center">
+  <img alt="CSV" src="https://img.shields.io/badge/CSV-supported-2ea44f">
+  <img alt="XLSX" src="https://img.shields.io/badge/XLSX-supported-217346">
+  <img alt="Resumable checkpoints" src="https://img.shields.io/badge/checkpoint-resumable-8250df">
+  <img alt="Multiple API keys" src="https://img.shields.io/badge/API_keys-multi--worker-0969da">
+  <img alt="Glossary modes" src="https://img.shields.io/badge/glossary-prefer_%7C_strict-bf8700">
+  <img alt="OpenAI-compatible endpoint" src="https://img.shields.io/badge/endpoint-OpenAI_compatible-111111">
+</p>
+
+<p align="center">
+  Concurrent, resumable translation for Python programs and CSV / XLSX corpora.<br>
+  Multi-key scheduling, terminology constraints, retries, and memory-bounded streaming.
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/aicorpusx/"><b>PyPI</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Geisteswille/aicorpusx-python"><b>GitHub</b></a>
+  &nbsp;·&nbsp;
+  <a href="#quick-start-file-to-file"><b>Quick start</b></a>
+  &nbsp;·&nbsp;
+  <a href="#public-api-summary"><b>API</b></a>
+  &nbsp;·&nbsp;
+  <a href="./LICENSE"><b>License</b></a>
+</p>
+
 # aicorpusx
 
 `aicorpusx` is a concurrent translation library for Python programs and CSV/XLSX corpora. It supports OpenAI-compatible `/chat/completions` services, multiple API keys, terminology constraints, retries, resumable file translation, in-memory workflows, and memory-bounded streaming pipelines.
+
+## Contents
+
+- [Features](#features)
+- [Installation](#installation)
+- [Choose an interface](#choose-an-interface)
+- [API credentials](#api-credentials)
+- [Quick start: file to file](#quick-start-file-to-file)
+- [Translate text in Python](#translate-text-in-python)
+- [Translate structured Python data](#translate-structured-python-data)
+- [Read, process, translate, and write a file](#read-process-translate-and-write-a-file)
+- [Large-file streaming](#large-file-streaming)
+- [Languages](#languages)
+- [Source language and content mode](#source-language-and-content-mode)
+- [Glossaries](#glossaries)
+- [Multiple API keys and resilience](#multiple-api-keys-and-resilience)
+- [Endpoint handling](#endpoint-handling)
+- [Public API summary](#public-api-summary)
 
 ## Features
 
@@ -561,3 +613,13 @@ from aicorpusx import (
 - `read_rows_iter`: stream dictionaries from CSV/XLSX.
 - `write_rows`: write dictionaries to CSV/XLSX.
 - `write_rows_iter`: incrementally consume and write dictionaries.
+
+---
+
+<p align="center">
+  <a href="https://pypi.org/project/aicorpusx/">PyPI</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Geisteswille/aicorpusx-python">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="./LICENSE">MIT License</a>
+</p>
